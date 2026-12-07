@@ -1,0 +1,96 @@
+:root {
+    --color-espresso: #3E2723;      /* Color 1: Primario oscuro */
+    --color-crema: #FDF8F2;         /* Color 2: Fondo cálido */
+    --color-dorado: #D9822B;        /* Color 3: Acento principal */
+    --color-dorado-hover: #B8691E;  /* Variación para estado hover */
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--color-crema);
+    color: var(--color-espresso);
+}
+
+.font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Clases de color */
+.bg-espresso {
+    background-color: var(--color-espresso);
+}
+
+.text-espresso {
+    color: var(--color-espresso);
+}
+
+.bg-crema {
+    background-color: var(--color-crema);
+}
+
+.text-crema {
+    color: var(--color-crema);
+}
+
+.bg-dorado {
+    background-color: var(--color-dorado);
+}
+
+.text-dorado {
+    color: var(--color-dorado);
+}
+
+.bg-dorado-suave {
+    background-color: rgba(217, 130, 43, 0.15);
+}
+
+/* Botones personalizados */
+.btn-dorado {
+    background-color: var(--color-dorado);
+    border-color: var(--color-dorado);
+    color: #FFFFFF;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-dorado:hover {
+    background-color: var(--color-dorado-hover);
+    border-color: var(--color-dorado-hover);
+    color: #FFFFFF;
+}
+
+.btn-outline-espresso {
+    border: 2px solid var(--color-espresso);
+    color: var(--color-espresso);
+    background-color: transparent;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-outline-espresso:hover {
+    background-color: var(--color-espresso);
+    color: var(--color-crema);
+}
+
+/* Estilos de Navbar */
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(253, 248, 242, 0.8);
+    font-weight: 500;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+    color: var(--color-dorado);
+}
+
+.icon-circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: rgba(217, 130, 43, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.max-w-700 {
+    max-width: 700px;
+}
